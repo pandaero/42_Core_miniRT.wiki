@@ -11,3 +11,5 @@ Welcome to the 42_Core_miniRT wiki!
 [Video](https://www.youtube.com/watch?v=nQ3TRft18Qw)
 
 [Enter The Matrices](https://www.youtube.com/watch?v=uQhTuRlWMxw)
+
+[Start With Vectors](https://www.youtube.com/watch?v=fNk_zzaMoSs&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab&index=1)
