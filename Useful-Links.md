@@ -9,3 +9,5 @@ Welcome to the 42_Core_miniRT wiki!
 [Ray tracing lecture](https://web.cs.hacettepe.edu.tr/~erkut/bco511.s12/w03-raytracing.pdf)
 
 [Video](https://www.youtube.com/watch?v=nQ3TRft18Qw)
+
+[Enter The Matrices](https://www.youtube.com/watch?v=uQhTuRlWMxw)
