@@ -15,3 +15,4 @@ Welcome to the 42_Core_miniRT wiki!
 [Start With Vectors](https://www.youtube.com/watch?v=fNk_zzaMoSs&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab&index=1)
 
 [Whitted Ray-Tracing C++ Tutorial](https://www.scratchapixel.com/lessons/3d-basic-rendering/ray-tracing-overview/light-transport-ray-tracing-whitted.html)
+
