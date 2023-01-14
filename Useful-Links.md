@@ -21,3 +21,5 @@ Welcome to the 42_Core_miniRT wiki!
 [Formula for intersection cylinder and ray](https://math.stackexchange.com/questions/3248356/calculating-ray-cylinder-intersection-points)
 
 [Formula for intersecting disc and ray](https://www.scratchapixel.com/lessons/3d-basic-rendering/minimal-ray-tracer-rendering-simple-shapes/ray-plane-and-ray-disk-intersection.html)
+
+[Formula for intersecting cylinder andray using a quadratic equation](https://www.cl.cam.ac.uk/teaching/1999/AGraphHCI/SMAG/node2.html)
