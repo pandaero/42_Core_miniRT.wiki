@@ -23,3 +23,5 @@ Welcome to the 42_Core_miniRT wiki!
 [Formula for intersecting disc and ray](https://www.scratchapixel.com/lessons/3d-basic-rendering/minimal-ray-tracer-rendering-simple-shapes/ray-plane-and-ray-disk-intersection.html)
 
 [Formula for intersecting cylinder andray using a quadratic equation](https://www.cl.cam.ac.uk/teaching/1999/AGraphHCI/SMAG/node2.html)
+
+[Formula for cylinder used by Pietro](http://www.illusioncatalyst.com/notes_files/mathematics/line_cylinder_intersection.php)
