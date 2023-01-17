@@ -50,7 +50,7 @@ typedef struct s_obj
           free_sphere(object->sphere);
         if (object->elem == CYLINDER)
           free_cylinder(object->cylinder);
-        free_object(object);
+        free(object);
       }
       ```
 ### Program Data Structure deletion
