@@ -51,6 +51,3 @@
     - `plane_point_normal_vec(point, vector normal)`
     - `sphere_col_centre_radius(colour, centre, radius)`
     - `cylinder_centre_orient_radius_height(centre, direction orientation, radius, height)`
-## Program Data Structure
-
-- ### Object Linked List
