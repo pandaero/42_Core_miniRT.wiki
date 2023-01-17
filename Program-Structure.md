@@ -35,21 +35,21 @@ typedef struct s_obj
         if (object->elem == POINT)
           free_point(object->point);
         if (object->elem == DIRECTION)
-          free_point(object->direction);
+          free_direction(object->direction);
         if (object->elem == VECTOR)
-          free_point(object->vector);
+          free_vector(object->vector);
         if (object->elem == RAY)
-          free_point(object->ray);
+          free_ray(object->ray);
         if (object->elem == CAMERA)
-          free_point(object->camera);
+          free_camera(object->camera);
         if (object->elem == SCREEN)
-          free_point(object->screen);
+          free_screen(object->screen);
         if (object->elem == PLANE)
-          free_point(object->plane);
+          free_plane(object->plane);
         if (object->elem == SPHERE)
-          free_point(object->sphere);
+          free_sphere(object->sphere);
         if (object->elem == CYLINDER)
-          free_point(object->cylinder);
+          free_cylinder(object->cylinder);
         free_object(object);
       }
       ```
