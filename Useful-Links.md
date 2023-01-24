@@ -16,6 +16,8 @@ Welcome to the 42_Core_miniRT wiki!
 
 [Whitted Ray-Tracing C++ Tutorial](https://www.scratchapixel.com/lessons/3d-basic-rendering/ray-tracing-overview/light-transport-ray-tracing-whitted.html)
 
+[Rendering](https://www.scratchapixel.com/lessons/3d-basic-rendering/introduction-to-shading/diffuse-lambertian-shading.html)
+
 [Intersecting sphere with ray](https://www.scratchapixel.com/lessons/3d-basic-rendering/minimal-ray-tracer-rendering-simple-shapes/ray-sphere-intersection.html)
 
 [Formula for intersection cylinder and ray](https://math.stackexchange.com/questions/3248356/calculating-ray-cylinder-intersection-points)
