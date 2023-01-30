@@ -31,3 +31,5 @@ Welcome to the 42_Core_miniRT wiki!
 [Diffused lighting in computer graphics definition](https://en.wikipedia.org/wiki/Computer_graphics_lighting)
 
 [Tutorial on how to do lighting by Quantitative Bytes](https://www.youtube.com/watch?v=dUtkihuUvvo)
+
+[Video on cylinder ray intersection](https://www.youtube.com/watch?v=UTz7ytMJ2yk&list=PL3WoIG-PLjSt54LvzY2SuBQDl-cXa11Tm&index=8&t=11s)
