@@ -29,3 +29,5 @@ Welcome to the 42_Core_miniRT wiki!
 [Formula for cylinder used by Pietro](http://www.illusioncatalyst.com/notes_files/mathematics/line_cylinder_intersection.php)
 
 [Diffused lighting in computer graphics definition](https://en.wikipedia.org/wiki/Computer_graphics_lighting)
+
+[Tutorial on how to do lighting by Quantitative Bytes](https://www.youtube.com/watch?v=dUtkihuUvvo)
