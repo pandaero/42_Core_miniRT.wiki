@@ -1,11 +1,16 @@
 ## Mandatory
 #### Camera
-Defined by location and viewing direction (vector)
+Defined by location and viewing direction
 #### Lights
-A - Ambient light properties
-Colour and lighting ratio
-L - (Spot) Light
-Location and brightness
+
+A - Ambient light: Colour and lighting ratio
+
+Intensity is uniform everywhere
+
+L - (Spot) Light: Location and lighting ratio
+
+Intensity decreases with distance
+
 #### Objects
 ##### Plane
 Defined by point, normal vector, and colour
